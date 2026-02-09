@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://your-username.github.io/your_own_db_living_in_your_browser/sitemap.xml
